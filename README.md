@@ -1,6 +1,4 @@
-# Address-Book Managment using C 
-# Address Book Management System in C
-
+# Address-Book Managment system using C 
 ## Project Description
 
 The Address Book Management System is a menu-driven application developed using C programming. It provides an efficient way to manage contact information, including names, phone numbers, and email addresses.
